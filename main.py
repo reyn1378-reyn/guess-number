@@ -1,3 +1,4 @@
+print("Welcome to the guessing game!")
 import random
 
 number = random.randint(1, 100)
